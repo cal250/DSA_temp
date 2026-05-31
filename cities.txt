@@ -1,0 +1,4 @@
+Index  City_Name
+1   kicukiro
+2   gasabo
+3   nyarugenge
